@@ -114,3 +114,6 @@ The ```./build.sh build``` command will populate the **/dist** directory
 * **/dist/bundle** contains the production-ready code/map.
 
 So, **you'll just have to write nice documented code, and unit tests** where needed !
+
+
+Ce dépôt est un miroir officiel du dépôt Edifice : https://github.com/edificeio/ode-ts-client
